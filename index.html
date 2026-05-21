@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Juan Suasnábar: datos, educación, políticas públicas, tableros y aplicaciones territoriales.">
+  <title>Juan Suasnábar | Datos, educación y políticas públicas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">JS</span>
+        <span>Juan Suasnábar</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Abrir menú</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#ejes">Ejes</a>
+        <a href="#herramientas">Herramientas</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">📊 Datos + educación + política pública</p>
+        <h1>Trabajo con datos, pero también sobre los datos.</h1>
+        <p class="hero-lead">
+          Docente, investigador y consultor especializado en educación, análisis de datos, tableros y herramientas para la toma de decisiones.
+        </p>
+        <div class="hero-actions" aria-label="Accesos rápidos">
+          <a class="button primary" href="#proyectos">Ver proyectos</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/juansuas/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button ghost" href="02_2026Curriculum%20Vitae%20-%20Juan%20Suasn%C3%A1bar.pdf" target="_blank" rel="noopener">CV</a>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Perfil profesional">
+        <div class="profile-cover"></div>
+        <div class="profile-body">
+          <div class="profile-photo-wrap" aria-label="Foto de Juan Suasnábar">
+            <img class="profile-photo" src="assets/juan-profile.png" alt="Foto de Juan Suasnábar" onerror="this.remove();">
+          </div>
+          <div class="profile-meta">
+            <span class="profile-badge">🧭 Tandil, Argentina</span>
+            <span class="profile-badge">🎓 UNICEN / UNIPE</span>
+          </div>
+          <h2>Juan Suasnábar</h2>
+          <p>Docente e investigador universitario | Consultor especializado en educación | Analista de datos | Power BI | Python | HTML | JavaScript</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section about" id="sobre-mi">
+      <div class="section-heading">
+        <p class="eyebrow">👋 Sobre mí</p>
+        <h2>Datos, insumos y materias primas para mejoras y transformaciones.</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-main">
+          <p>
+            Trabajo en la intersección entre datos, educación y políticas públicas. Soy docente e investigador en la Universidad Nacional del Centro de la Provincia de Buenos Aires y actualmente coordino el Observatorio Educativo y Social de la UNIPE.
+          </p>
+          <p>
+            Soy Licenciado en Ciencias de la Educación, tengo formación de posgrado en Big Data y actualmente curso estudios en Inteligencia Artificial e Ingeniería del Conocimiento. Me interesa el cruce entre producción de conocimiento y desarrollo tecnológico.
+          </p>
+          <p>
+            Investigo los sistemas de información educativa, la calidad e integración de datos y sus condiciones de uso: cómo se producen, circulan e interpretan los datos, y qué implicancias tiene eso para la investigación, la gestión y la toma de decisiones.
+          </p>
+          <p>
+            Entiendo los datos como una infraestructura central de la vida contemporánea: no son neutros, organizan la mirada sobre la realidad y distribuyen poder. La inteligencia artificial puede pensarse como su forma más elaborada, y también más opaca.
+          </p>
+        </div>
+        <div class="about-side">
+          <h3>Qué hago ⚙️</h3>
+          <ul>
+            <li>Análisis, integración y limpieza de datos educativos.</li>
+            <li>Construcción de tableros y modelos de datos.</li>
+            <li>Diseño de herramientas web para investigación y gestión.</li>
+            <li>Visualización crítica, difusión y apropiación de datos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyectos">
+      <div class="section-heading">
+        <p class="eyebrow">🧪 Proyectos destacados</p>
+        <h2>Un mapa de productos, preguntas y herramientas.</h2>
+      </div>
+      <div class="category-cards" id="categoryCards" aria-label="Categorías de proyectos"></div>
+      <div class="project-sections" id="projectSections"></div>
+    </section>
+
+    <section class="section workstreams" id="ejes">
+      <div class="section-heading">
+        <p class="eyebrow">🧩 Ejes de trabajo</p>
+        <h2>Donde los datos se vuelven capacidad institucional.</h2>
+      </div>
+      <div class="workstream-grid">
+        <article><span>01</span><h3>Visualización de datos</h3></article>
+        <article><span>02</span><h3>Tableros de monitoreo</h3></article>
+        <article><span>03</span><h3>Sistemas de información educativa</h3></article>
+        <article><span>04</span><h3>Planificación territorial</h3></article>
+        <article><span>05</span><h3>Automatización de procesos</h3></article>
+        <article><span>06</span><h3>Análisis de indicadores educativos</h3></article>
+      </div>
+    </section>
+
+    <section class="section tools" id="herramientas">
+      <div class="section-heading">
+        <p class="eyebrow">🛠 Herramientas y tecnologías</p>
+        <h2>Stack de trabajo, sin fuegos artificiales innecesarios.</h2>
+      </div>
+      <div class="tool-list" id="toolList"></div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-content">
+        <p class="eyebrow">📬 Contacto</p>
+        <h2>Hablemos de datos, educación y decisiones públicas.</h2>
+        <p>
+          Para proyectos de investigación, tableros, sistemas de información educativa o ideas raras pero prometedoras, este es un buen lugar para empezar.
+        </p>
+      </div>
+      <div class="contact-links" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="currentYear"></span> Juan Suasnábar. Hecho con HTML, CSS, JavaScript y una dosis razonable de obstinación.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
